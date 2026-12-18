@@ -1,0 +1,283 @@
+[
+  {
+    "id": "visualEditing.showMoreReplies",
+    "source": "{count, plural, one {Show # more reply} other {Show # more replies}}",
+    "ko": "{count, plural, one {답글 #개 더 보기} other {답글 #개 더 보기}}"
+  },
+  {
+    "id": "adminShell.pageTitle",
+    "source": "{siteName} Admin",
+    "ko": "{siteName} 관리자"
+  },
+  {
+    "id": "{siteName} has moved to {siteHost}",
+    "ko": "{siteName} 사이트가 {siteHost} 주소로 이전했습니다"
+  },
+  {
+    "id": "{siteName} is now at {siteHost}. Sign in there from now on.",
+    "ko": "{siteName}의 새 주소는 {siteHost}입니다. 앞으로는 새 주소에서 로그인하세요."
+  },
+  {
+    "id": "visualEditing.altText",
+    "source": "Alt text",
+    "ko": "대체 텍스트"
+  },
+  {
+    "id": "visualEditing.back",
+    "source": "Back",
+    "ko": "뒤로"
+  },
+  {
+    "id": "Breadcrumb",
+    "ko": "현재 위치"
+  },
+  {
+    "id": "Click to copy",
+    "ko": "클릭하여 복사"
+  },
+  {
+    "id": "visualEditing.close",
+    "source": "Close",
+    "ko": "닫기"
+  },
+  {
+    "id": "visualEditing.comment",
+    "source": "Comment",
+    "ko": "편집 의견"
+  },
+  {
+    "id": "visualEditing.commentDeleted",
+    "source": "Comment deleted",
+    "ko": "편집 의견 삭제됨"
+  },
+  {
+    "id": "visualEditing.commentOnField",
+    "source": "Comment on {field}",
+    "ko": "{field} 필드에 편집 의견 남기기"
+  },
+  {
+    "id": "visualEditing.commentOnSelection",
+    "source": "Comment on the selection",
+    "ko": "선택 영역에 편집 의견 남기기"
+  },
+  {
+    "id": "visualEditing.commentOnEntry",
+    "source": "Comment on this entry",
+    "ko": "이 항목에 편집 의견 남기기"
+  },
+  {
+    "id": "visualEditing.commentsOnField",
+    "source": "Comments on {field}",
+    "ko": "{field} 필드의 편집 의견"
+  },
+  {
+    "id": "visualEditing.commentsOnFieldCount",
+    "source": "Comments on {field}: {count} open",
+    "ko": "{field} 필드의 미해결 편집 의견 {count}개"
+  },
+  {
+    "id": "visualEditing.commentsOnEntry",
+    "source": "Comments on this entry",
+    "ko": "이 항목의 편집 의견"
+  },
+  {
+    "id": "visualEditing.commentsOnEntryCount",
+    "source": "Comments on this entry: {count} open",
+    "ko": "이 항목의 미해결 편집 의견 {count}개"
+  },
+  {
+    "id": "Copy",
+    "ko": "복사"
+  },
+  {
+    "id": "adminShell.loadFailed",
+    "source": "Could not load {siteName}. Reload the page to try again.",
+    "ko": "{siteName} 사이트를 불러오지 못했습니다. 페이지를 새로고침해 다시 시도하세요."
+  },
+  {
+    "id": "visualEditing.commentsLoadFailedReload",
+    "source": "Couldn’t load comments. Reload the page to try again.",
+    "ko": "편집 의견을 불러오지 못했습니다. 페이지를 새로고침해 다시 시도하세요."
+  },
+  {
+    "id": "visualEditing.commentActionFailed",
+    "source": "Couldn't save. Try again.",
+    "ko": "저장하지 못했습니다. 다시 시도하세요."
+  },
+  {
+    "id": "visualEditing.deletedUser",
+    "source": "Deleted user",
+    "ko": "삭제된 사용자"
+  },
+  {
+    "id": "visualEditing.altTextPlaceholder",
+    "source": "Describe the image",
+    "ko": "이미지를 설명하세요"
+  },
+  {
+    "id": "visualEditing.draft",
+    "source": "Draft",
+    "ko": "초안"
+  },
+  {
+    "id": "visualEditing.mediaLoadFailed",
+    "source": "Failed to load media",
+    "ko": "미디어를 불러오지 못했습니다"
+  },
+  {
+    "id": "Go to sign-in",
+    "ko": "로그인하러 가기"
+  },
+  {
+    "id": "visualEditing.image",
+    "source": "Image",
+    "ko": "이미지"
+  },
+  {
+    "id": "adminShell.loading",
+    "source": "Loading {siteName}...",
+    "ko": "{siteName} 불러오는 중…"
+  },
+  {
+    "id": "visualEditing.loading",
+    "source": "Loading…",
+    "ko": "불러오는 중…"
+  },
+  {
+    "id": "visualEditing.mediaLibrary",
+    "source": "Media Library",
+    "ko": "미디어 라이브러리"
+  },
+  {
+    "id": "More information",
+    "ko": "자세한 정보"
+  },
+  {
+    "id": "visualEditing.noImageSelected",
+    "source": "No image selected",
+    "ko": "선택한 이미지 없음"
+  },
+  {
+    "id": "visualEditing.noImagesFound",
+    "source": "No images found",
+    "ko": "이미지를 찾을 수 없습니다"
+  },
+  {
+    "id": "visualEditing.noOpenComments",
+    "source": "No open comments",
+    "ko": "미해결 편집 의견 없음"
+  },
+  {
+    "id": "visualEditing.onField",
+    "source": "On {field}",
+    "ko": "{field} 필드"
+  },
+  {
+    "id": "visualEditing.onBlock",
+    "source": "On a block",
+    "ko": "블록"
+  },
+  {
+    "id": "Open the sign-in page at the new address:",
+    "ko": "새 주소에서 로그인 페이지를 여세요."
+  },
+  {
+    "id": "Passkeys from the old address don't work there. Sign in with an email link, then add a passkey in Security settings.",
+    "ko": "이전 주소의 패스키는 새 주소에서 작동하지 않습니다. 이메일 링크로 로그인한 뒤 보안 설정에서 패스키를 추가하세요."
+  },
+  {
+    "id": "visualEditing.published",
+    "source": "Published",
+    "ko": "게시됨"
+  },
+  {
+    "id": "adminShell.reload",
+    "source": "Reload",
+    "ko": "새로고침"
+  },
+  {
+    "id": "visualEditing.removeImage",
+    "source": "Remove",
+    "ko": "제거"
+  },
+  {
+    "id": "visualEditing.replaceImage",
+    "source": "Replace",
+    "ko": "교체"
+  },
+  {
+    "id": "visualEditing.reply",
+    "source": "Reply",
+    "ko": "답글"
+  },
+  {
+    "id": "visualEditing.resolve",
+    "source": "Resolve",
+    "ko": "해결"
+  },
+  {
+    "id": "visualEditing.saveFailed",
+    "source": "Save failed",
+    "ko": "저장 실패"
+  },
+  {
+    "id": "visualEditing.saved",
+    "source": "Saved",
+    "ko": "저장됨"
+  },
+  {
+    "id": "visualEditing.saving",
+    "source": "Saving…",
+    "ko": "저장 중…"
+  },
+  {
+    "id": "visualEditing.selectionOneParagraph",
+    "source": "Select text within one paragraph to comment on it",
+    "ko": "의견을 남기려면 한 단락 안에서 텍스트를 선택하세요"
+  },
+  {
+    "id": "visualEditing.selectionUnsupported",
+    "source": "Text here can’t take a comment. Comment on the whole field instead.",
+    "ko": "이 텍스트에는 의견을 남길 수 없습니다. 필드 전체에 의견을 남기세요."
+  },
+  {
+    "id": "visualEditing.selectionTooLong",
+    "source": "That selection is too long to comment on",
+    "ko": "선택한 텍스트가 너무 길어 의견을 남길 수 없습니다"
+  },
+  {
+    "id": "visualEditing.selectionUnkeyed",
+    "source": "This block can’t take a comment yet. Save the entry, then try again.",
+    "ko": "이 블록에는 아직 의견을 남길 수 없습니다. 항목을 저장한 뒤 다시 시도하세요."
+  },
+  {
+    "id": "visualEditing.unknownUser",
+    "source": "Unknown user",
+    "ko": "알 수 없는 사용자"
+  },
+  {
+    "id": "visualEditing.unnamedUser",
+    "source": "Unnamed user",
+    "ko": "이름 없는 사용자"
+  },
+  {
+    "id": "visualEditing.unpublishedChanges",
+    "source": "Unpublished changes",
+    "ko": "게시하지 않은 변경 사항"
+  },
+  {
+    "id": "visualEditing.unsaved",
+    "source": "Unsaved",
+    "ko": "저장되지 않음"
+  },
+  {
+    "id": "visualEditing.uploadImage",
+    "source": "Upload",
+    "ko": "업로드"
+  },
+  {
+    "id": "visualEditing.uploadingFile",
+    "source": "Uploading {filename}…",
+    "ko": "{filename} 업로드 중…"
+  }
+]

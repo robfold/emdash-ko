@@ -1,0 +1,441 @@
+[
+  {
+    "id": "{0, plural, one {# field needs attention} other {# fields need attention}}",
+    "ko": "{0, plural, one {확인이 필요한 필드 #개} other {확인이 필요한 필드 #개}}"
+  },
+  {
+    "id": "{0, plural, one {# version} other {# versions}}",
+    "ko": "{0, plural, one {버전 #개} other {버전 #개}}"
+  },
+  {
+    "id": "{label} · version {versionNumber}",
+    "ko": "{label} · 버전 {versionNumber}"
+  },
+  {
+    "id": "{label} {position}",
+    "ko": "{label} {position}"
+  },
+  {
+    "id": "{label} actions",
+    "ko": "{label} 작업"
+  },
+  {
+    "id": "{label}: {value}",
+    "ko": "{label} · {value}"
+  },
+  {
+    "id": "{list} +{more}",
+    "ko": "{list} 외 {more}개"
+  },
+  {
+    "id": "{maxItems, plural, one {This field holds up to # block.} other {This field holds up to # blocks.}}",
+    "ko": "{maxItems, plural, one {이 필드에는 블록을 최대 #개까지 넣을 수 있습니다.} other {이 필드에는 블록을 최대 #개까지 넣을 수 있습니다.}}"
+  },
+  {
+    "id": "{moved} is already first",
+    "ko": "‘{moved}’ 항목이 이미 맨 앞에 있습니다"
+  },
+  {
+    "id": "{moved} is already last",
+    "ko": "‘{moved}’ 항목이 이미 맨 뒤에 있습니다"
+  },
+  {
+    "id": "{toFix, plural, one {# to fix. Go to the problem} other {# to fix. Go to the next problem}}",
+    "ko": "{toFix, plural, one {수정할 항목 #개. 문제로 이동} other {수정할 항목 #개. 다음 문제로 이동}}"
+  },
+  {
+    "id": "{toFix, plural, one {# to fix} other {# to fix}}",
+    "ko": "{toFix, plural, one {수정할 항목 #개} other {수정할 항목 #개}}"
+  },
+  {
+    "id": "<0>Alt-click</0> to add above",
+    "ko": "위에 추가하려면 <0>Alt 키를 누른 채 클릭</0>"
+  },
+  {
+    "id": "<0>Click</0> to add below",
+    "ko": "아래에 추가하려면 <0>클릭</0>"
+  },
+  {
+    "id": "<0>Click</0> to open menu",
+    "ko": "메뉴를 열려면 <0>클릭</0>"
+  },
+  {
+    "id": "<0>Drag</0> to move",
+    "ko": "이동하려면 <0>드래그</0>"
+  },
+  {
+    "id": "Add a caption",
+    "ko": "캡션 추가"
+  },
+  {
+    "id": "Add block above",
+    "ko": "위에 블록 추가"
+  },
+  {
+    "id": "Add block below",
+    "ko": "아래에 블록 추가"
+  },
+  {
+    "id": "Add block below {label}",
+    "ko": "{label} 아래에 블록 추가"
+  },
+  {
+    "id": "Add item above",
+    "ko": "위에 항목 추가"
+  },
+  {
+    "id": "Add item below",
+    "ko": "아래에 항목 추가"
+  },
+  {
+    "id": "Add item to {label}",
+    "ko": "{label}에 항목 추가"
+  },
+  {
+    "id": "Add one or more link buttons",
+    "ko": "링크 버튼 하나 이상 추가"
+  },
+  {
+    "id": "Advanced: {blockLabel}",
+    "ko": "{blockLabel} 고급 설정"
+  },
+  {
+    "id": "Align center",
+    "ko": "가운데 정렬"
+  },
+  {
+    "id": "Align left",
+    "ko": "왼쪽 정렬"
+  },
+  {
+    "id": "Align right",
+    "ko": "오른쪽 정렬"
+  },
+  {
+    "id": "Basic blocks",
+    "ko": "기본 블록"
+  },
+  {
+    "id": "button",
+    "ko": "버튼"
+  },
+  {
+    "id": "Buttons",
+    "ko": "버튼"
+  },
+  {
+    "id": "Clear formatting",
+    "ko": "서식 지우기"
+  },
+  {
+    "id": "Collapse all",
+    "ko": "모두 접기"
+  },
+  {
+    "id": "Content search is unavailable. Paste a URL instead.",
+    "ko": "콘텐츠를 검색할 수 없습니다. URL을 붙여넣으세요."
+  },
+  {
+    "id": "CSS code",
+    "ko": "CSS 코드"
+  },
+  {
+    "id": "Delete {confirmName}?",
+    "ko": "‘{confirmName}’ 블록을 삭제하시겠습니까?"
+  },
+  {
+    "id": "Deleted {name}",
+    "ko": "‘{name}’ 블록을 삭제했습니다"
+  },
+  {
+    "id": "Duplicated {copied}",
+    "ko": "‘{copied}’ 항목을 복제했습니다"
+  },
+  {
+    "id": "Duplicated {name}",
+    "ko": "‘{name}’ 블록을 복제했습니다"
+  },
+  {
+    "id": "Embed a page from another site",
+    "ko": "다른 사이트의 페이지 삽입"
+  },
+  {
+    "id": "Embed code",
+    "ko": "삽입 코드"
+  },
+  {
+    "id": "Embedded content",
+    "ko": "삽입된 콘텐츠"
+  },
+  {
+    "id": "Enter a full URL, such as https://example.com.",
+    "ko": "https://example.com 같은 전체 URL을 입력하세요."
+  },
+  {
+    "id": "Enter a number between {min} and {max}.",
+    "ko": "{min} 이상 {max} 이하의 숫자를 입력하세요."
+  },
+  {
+    "id": "Enter a number of {max} or less.",
+    "ko": "{max} 이하의 숫자를 입력하세요."
+  },
+  {
+    "id": "Enter a number of {min} or more.",
+    "ko": "{min} 이상의 숫자를 입력하세요."
+  },
+  {
+    "id": "esc",
+    "ko": "Esc"
+  },
+  {
+    "id": "Expand all",
+    "ko": "모두 펼치기"
+  },
+  {
+    "id": "Fill in at least one field.",
+    "ko": "필드를 하나 이상 입력하세요."
+  },
+  {
+    "id": "Fill in what this block shows.",
+    "ko": "이 블록에 표시할 내용을 입력하세요."
+  },
+  {
+    "id": "Format selection",
+    "ko": "선택 영역 서식 지정"
+  },
+  {
+    "id": "Go to the next problem",
+    "ko": "다음 문제로 이동"
+  },
+  {
+    "id": "Has fields to fix",
+    "ko": "수정이 필요한 필드가 있습니다"
+  },
+  {
+    "id": "Horizontal",
+    "ko": "가로"
+  },
+  {
+    "id": "HTML block options",
+    "ko": "HTML 블록 옵션"
+  },
+  {
+    "id": "HTML block preview",
+    "ko": "HTML 블록 미리보기"
+  },
+  {
+    "id": "HTML code",
+    "ko": "HTML 코드"
+  },
+  {
+    "id": "HTML only, cleaned, using your site's styles.",
+    "ko": "정제한 HTML에 사이트 스타일을 적용합니다."
+  },
+  {
+    "id": "Iframe block options",
+    "ko": "아이프레임 블록 옵션"
+  },
+  {
+    "id": "Image controls",
+    "ko": "이미지 제어"
+  },
+  {
+    "id": "Inline",
+    "ko": "인라인"
+  },
+  {
+    "id": "Inline blocks use your site's styles. Your site removes scripts, style tags and style attributes, and empties iframes other than YouTube and Vimeo.",
+    "ko": "인라인 블록에는 사이트 스타일이 적용됩니다. 사이트는 스크립트, 스타일 태그와 스타일 속성을 제거하고 YouTube와 Vimeo를 제외한 아이프레임의 내용을 비웁니다."
+  },
+  {
+    "id": "Insert",
+    "ko": "삽입"
+  },
+  {
+    "id": "Insert video",
+    "ko": "동영상 삽입"
+  },
+  {
+    "id": "Isolated frame",
+    "ko": "격리된 프레임"
+  },
+  {
+    "id": "JavaScript code",
+    "ko": "JavaScript 코드"
+  },
+  {
+    "id": "JS",
+    "ko": "JS"
+  },
+  {
+    "id": "Layout",
+    "ko": "레이아웃"
+  },
+  {
+    "id": "Link options",
+    "ko": "링크 옵션"
+  },
+  {
+    "id": "List",
+    "ko": "목록"
+  },
+  {
+    "id": "Load preview",
+    "ko": "미리보기 불러오기"
+  },
+  {
+    "id": "More formatting",
+    "ko": "서식 더 보기"
+  },
+  {
+    "id": "Moved {moved} to position {position} of {total}",
+    "ko": "‘{moved}’ 항목을 전체 {total}개 중 {position}번째로 이동했습니다"
+  },
+  {
+    "id": "Moved {name} to position {position} of {total}",
+    "ko": "‘{name}’ 블록을 전체 {total}개 중 {position}번째로 이동했습니다"
+  },
+  {
+    "id": "No description yet",
+    "ko": "아직 설명이 없습니다"
+  },
+  {
+    "id": "No editor is available for this block type. Its content is preserved.",
+    "ko": "이 블록 유형에 사용할 수 있는 편집기가 없습니다. 블록 내용은 그대로 보존됩니다."
+  },
+  {
+    "id": "No iframe found in this code. For an embed that runs a script, use an HTML block.",
+    "ko": "이 코드에 아이프레임이 없습니다. 스크립트를 실행하는 콘텐츠를 삽입하려면 HTML 블록을 사용하세요."
+  },
+  {
+    "id": "Nothing to preview yet.",
+    "ko": "아직 미리 볼 내용이 없습니다."
+  },
+  {
+    "id": "On the site",
+    "ko": "사이트에서"
+  },
+  {
+    "id": "Only https links can be embedded.",
+    "ko": "https 링크만 삽입할 수 있습니다."
+  },
+  {
+    "id": "Paste an embed code or an https link…",
+    "ko": "삽입 코드 또는 https 링크를 붙여넣으세요…"
+  },
+  {
+    "id": "Paste the address of what to embed.",
+    "ko": "삽입할 콘텐츠의 주소를 붙여넣으세요."
+  },
+  {
+    "id": "Press Escape to leave the code editor.",
+    "ko": "코드 편집기에서 나가려면 Esc 키를 누르세요."
+  },
+  {
+    "id": "Run preview",
+    "ko": "미리보기 실행"
+  },
+  {
+    "id": "Runs HTML, CSS and JavaScript in a sandbox.",
+    "ko": "샌드박스에서 HTML, CSS, JavaScript를 실행합니다."
+  },
+  {
+    "id": "Selection actions",
+    "ko": "선택 영역 작업"
+  },
+  {
+    "id": "Start writing with plain text",
+    "ko": "서식 없는 텍스트로 작성 시작"
+  },
+  {
+    "id": "Style",
+    "ko": "스타일"
+  },
+  {
+    "id": "Text",
+    "ko": "텍스트"
+  },
+  {
+    "id": "The admin's security policy blocked some resources this block loads, such as external scripts, fonts or frames. Your site may still load them.",
+    "ko": "관리자 화면의 보안 정책이 이 블록에서 불러오는 외부 스크립트, 글꼴, 프레임 등 일부 리소스를 차단했습니다. 사이트에서는 불러올 수 있습니다."
+  },
+  {
+    "id": "This block embeds a page from {0}.",
+    "ko": "이 블록은 {0}의 페이지를 삽입합니다."
+  },
+  {
+    "id": "This block has no fields.",
+    "ko": "이 블록에는 필드가 없습니다."
+  },
+  {
+    "id": "This block runs JavaScript.",
+    "ko": "이 블록은 JavaScript를 실행합니다."
+  },
+  {
+    "id": "This block type can no longer be added to this field, so the block can't be restored after you delete it.",
+    "ko": "이 필드에는 더 이상 이 유형의 블록을 추가할 수 없으므로 삭제하면 복원할 수 없습니다."
+  },
+  {
+    "id": "This block uses an older version of its type, so it can't be restored after you delete it.",
+    "ko": "이 블록은 이전 버전의 블록 유형을 사용하므로 삭제하면 복원할 수 없습니다."
+  },
+  {
+    "id": "This block was deleted, so your changes can't be saved.",
+    "ko": "이 블록이 삭제되어 변경 사항을 저장할 수 없습니다."
+  },
+  {
+    "id": "This block's stored definition is unavailable, so it can't be restored after you delete it.",
+    "ko": "이 블록에 저장된 정의를 사용할 수 없으므로 삭제하면 복원할 수 없습니다."
+  },
+  {
+    "id": "This link can't be used. Enter a web address, such as https://example.com.",
+    "ko": "이 링크는 사용할 수 없습니다. https://example.com 같은 웹 주소를 입력하세요."
+  },
+  {
+    "id": "Type to filter",
+    "ko": "입력하여 필터링"
+  },
+  {
+    "id": "Type to search",
+    "ko": "입력하여 검색"
+  },
+  {
+    "id": "Upload or choose a video",
+    "ko": "동영상 업로드 또는 선택"
+  },
+  {
+    "id": "Vertical",
+    "ko": "세로"
+  },
+  {
+    "id": "Write CSS…",
+    "ko": "CSS 작성…"
+  },
+  {
+    "id": "Write HTML, or paste a snippet with its styles and scripts…",
+    "ko": "HTML을 작성하거나 스타일과 스크립트가 포함된 코드 조각을 붙여넣으세요…"
+  },
+  {
+    "id": "Write HTML…",
+    "ko": "HTML 작성…"
+  },
+  {
+    "id": "Write JavaScript…",
+    "ko": "JavaScript 작성…"
+  },
+  {
+    "id": "Default",
+    "context": "button style",
+    "ko": "기본"
+  },
+  {
+    "id": "Fill",
+    "context": "button style",
+    "ko": "채우기"
+  },
+  {
+    "id": "Outline",
+    "context": "button style",
+    "ko": "윤곽선"
+  }
+]

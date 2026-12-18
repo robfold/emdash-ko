@@ -1,0 +1,443 @@
+[
+  {
+    "id": "(optional)",
+    "ko": "(선택 사항)"
+  },
+  {
+    "id": "{0, plural, one {# field} other {# fields}}",
+    "ko": "{0, plural, one {필드 #개} other {필드 #개}}"
+  },
+  {
+    "id": "{0, plural, one {# hit} other {# hits}}",
+    "ko": "{0, plural, one {접근 #회} other {접근 #회}}"
+  },
+  {
+    "id": "{0, plural, one {# menu skipped (already exists)} other {# menus skipped (already exist)}}",
+    "ko": "{0, plural, one {메뉴 #개 건너뜀(이미 존재함)} other {메뉴 #개 건너뜀(이미 존재함)}}"
+  },
+  {
+    "id": "{0, plural, one {# plugin} other {# plugins}}",
+    "ko": "{0, plural, one {플러그인 #개} other {플러그인 #개}}"
+  },
+  {
+    "id": "{0, plural, one {One more entry is not shown.} other {# more entries are not shown.}}",
+    "ko": "{0, plural, one {표시되지 않은 항목이 1개 더 있습니다.} other {표시되지 않은 항목이 #개 더 있습니다.}}"
+  },
+  {
+    "id": "{0, plural, one {Permanently delete # comment? This cannot be undone.} other {Permanently delete # comments? This cannot be undone.}}",
+    "ko": "{0, plural, one {댓글 #개를 완전히 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.} other {댓글 #개를 완전히 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.}}"
+  },
+  {
+    "id": "{hiddenCount, plural, one {Show # more collection} other {Show # more collections}}",
+    "ko": "{hiddenCount, plural, one {컬렉션 #개 더 보기} other {컬렉션 #개 더 보기}}"
+  },
+  {
+    "id": "{hiddenRejectionCount, plural, one {Show # more entry} other {Show # more entries}}",
+    "ko": "{hiddenRejectionCount, plural, one {항목 #개 더 보기} other {항목 #개 더 보기}}"
+  },
+  {
+    "id": "{maximum, plural, one {Keep to # item} other {Keep to # items}}",
+    "ko": "{maximum, plural, one {항목은 최대 #개까지 가능합니다} other {항목은 최대 #개까지 가능합니다}}"
+  },
+  {
+    "id": "{maximum, plural, one {Use at most # character} other {Use at most # characters}}",
+    "ko": "{maximum, plural, one {#자 이하로 입력하세요} other {#자 이하로 입력하세요}}"
+  },
+  {
+    "id": "{minimum, plural, one {Add at least # item} other {Add at least # items}}",
+    "ko": "{minimum, plural, one {항목을 #개 이상 추가하세요} other {항목을 #개 이상 추가하세요}}"
+  },
+  {
+    "id": "{minimum, plural, one {Use at least # character} other {Use at least # characters}}",
+    "ko": "{minimum, plural, one {#자 이상 입력하세요} other {#자 이상 입력하세요}}"
+  },
+  {
+    "id": "{name} is over position {position} of {total}",
+    "ko": "{name} 항목의 현재 위치는 전체 {total}개 중 {position}번째입니다"
+  },
+  {
+    "id": "{name} was not moved",
+    "ko": "{name} 항목을 이동하지 않았습니다"
+  },
+  {
+    "id": "{policyRejected, plural, one {Open the affected entry, fix the reason shown, and schedule it again. A successful schedule or publish clears this notice.} other {Open the affected entries, fix the reasons shown, and schedule them again. A successful schedule or publish clears each notice.}}",
+    "ko": "{policyRejected, plural, one {해당 항목을 열어 표시된 문제를 해결한 뒤 다시 예약하세요. 예약하거나 게시하면 해당 알림이 사라집니다.} other {해당 항목을 열어 표시된 문제를 해결한 뒤 다시 예약하세요. 예약하거나 게시하면 해당 알림이 사라집니다.}}"
+  },
+  {
+    "id": "404 logging is turned off",
+    "ko": "404 오류 기록이 꺼져 있습니다"
+  },
+  {
+    "id": "A name cannot be generated from this label. Type one manually using lowercase letters, numbers, and underscores.",
+    "ko": "이 라벨로 이름을 생성할 수 없습니다. 영문 소문자, 숫자, 밑줄로 직접 입력하세요."
+  },
+  {
+    "id": "A new version of EmDash is ready",
+    "ko": "EmDash 새 버전이 나왔습니다"
+  },
+  {
+    "id": "A slug cannot be generated from these role names. Type one manually using lowercase letters, numbers, and underscores.",
+    "ko": "이 역할 이름으로는 슬러그를 생성할 수 없습니다. 영문 소문자, 숫자, 밑줄로 직접 입력하세요."
+  },
+  {
+    "id": "A slug cannot be generated from this label. Type one manually.",
+    "ko": "이 라벨로 슬러그를 생성할 수 없습니다. 직접 입력하세요."
+  },
+  {
+    "id": "Actions for comment by {author}",
+    "ko": "{author}님이 작성한 댓글 작업"
+  },
+  {
+    "id": "Actions for redirect {0}",
+    "ko": "{0} 리디렉션 작업"
+  },
+  {
+    "id": "Another redirect already uses this source path. Enter a different one.",
+    "ko": "다른 리디렉션이 이미 이 소스 경로를 사용하고 있습니다. 다른 경로를 입력하세요."
+  },
+  {
+    "id": "Another relation already uses this slug. Enter a different one.",
+    "ko": "다른 관계가 이미 이 슬러그를 사용하고 있습니다. 다른 슬러그를 입력하세요."
+  },
+  {
+    "id": "Another section already uses this slug. Enter a different one.",
+    "ko": "다른 섹션이 이미 이 슬러그를 사용하고 있습니다. 다른 슬러그를 입력하세요."
+  },
+  {
+    "id": "Another sub-field already uses this slug. Enter a different one.",
+    "ko": "다른 하위 필드가 이미 이 슬러그를 사용하고 있습니다. 다른 슬러그를 입력하세요."
+  },
+  {
+    "id": "Another taxonomy already uses this name. Enter a different one.",
+    "ko": "다른 분류가 이미 이 이름을 사용하고 있습니다. 다른 이름을 입력하세요."
+  },
+  {
+    "id": "Another term already uses this slug. Enter a different one.",
+    "ko": "다른 분류 항목이 이미 이 슬러그를 사용하고 있습니다. 다른 슬러그를 입력하세요."
+  },
+  {
+    "id": "Bot protection blocked the connection",
+    "ko": "봇 보호 기능이 연결을 차단했습니다"
+  },
+  {
+    "id": "Cache",
+    "ko": "캐시"
+  },
+  {
+    "id": "Change the field's label and what it accepts.",
+    "ko": "필드 라벨과 허용할 값을 변경하세요."
+  },
+  {
+    "id": "Check the format",
+    "ko": "형식을 확인하세요"
+  },
+  {
+    "id": "Choose a collection.",
+    "ko": "컬렉션을 선택하세요."
+  },
+  {
+    "id": "Choose a content type.",
+    "ko": "콘텐츠 유형을 선택하세요."
+  },
+  {
+    "id": "Choose a relationship.",
+    "ko": "관계를 선택하세요."
+  },
+  {
+    "id": "Choose at least one block type.",
+    "ko": "블록 유형을 하나 이상 선택하세요."
+  },
+  {
+    "id": "Choose one of the options",
+    "ko": "옵션 중 하나를 선택하세요"
+  },
+  {
+    "id": "Choose what kind of content the field holds.",
+    "ko": "필드에 담을 콘텐츠의 종류를 선택하세요."
+  },
+  {
+    "id": "Choose what the navigation and editor sidebars show, and in what order",
+    "ko": "탐색 및 편집기 사이드바에 표시할 항목과 순서 선택"
+  },
+  {
+    "id": "Cloudflare's bot protection answered with a challenge page, so EmDash can't reach the EmDash Exporter API. Allow requests to /wp-json/emdash/v1/ (and ?rest_route=/emdash/v1/ on sites without pretty permalinks), for example with a WAF custom rule that skips bot protection, or pause bot protection during the migration, then try again.",
+    "ko": "Cloudflare 봇 보호 기능이 확인 페이지를 반환해 EmDash가 EmDash Exporter API에 연결할 수 없습니다. /wp-json/emdash/v1/ 요청을 허용하세요. 사용자 정의 고유주소를 사용하지 않는 사이트에서는 ?rest_route=/emdash/v1/ 요청도 허용하세요. 해당 요청에 봇 보호를 적용하지 않는 WAF 사용자 지정 규칙을 설정하거나 이전하는 동안 봇 보호를 일시 중지한 뒤 다시 시도하세요."
+  },
+  {
+    "id": "Copy update command",
+    "ko": "업데이트 명령어 복사"
+  },
+  {
+    "id": "Disable redirect {0}",
+    "ko": "{0} 리디렉션 비활성화"
+  },
+  {
+    "id": "Edit section",
+    "ko": "섹션 편집"
+  },
+  {
+    "id": "Editors can select a second image for each image in the text, which the site shows in dark mode.",
+    "ko": "편집자가 본문의 이미지마다 다크 모드용 이미지를 추가로 선택할 수 있습니다. 사이트는 다크 모드에서 이 이미지를 표시합니다."
+  },
+  {
+    "id": "Empty",
+    "ko": "비어 있음"
+  },
+  {
+    "id": "Enable redirect {0}",
+    "ko": "{0} 리디렉션 활성화"
+  },
+  {
+    "id": "Enter {formatted} or less",
+    "ko": "{formatted} 이하로 입력하세요"
+  },
+  {
+    "id": "Enter {formatted} or more",
+    "ko": "{formatted} 이상 입력하세요"
+  },
+  {
+    "id": "Enter a destination different from the source.",
+    "ko": "소스와 다른 대상을 입력하세요."
+  },
+  {
+    "id": "Enter a destination path.",
+    "ko": "대상 경로를 입력하세요."
+  },
+  {
+    "id": "Enter a maximum that is at least the minimum.",
+    "ko": "최댓값은 최솟값보다 크거나 같아야 합니다."
+  },
+  {
+    "id": "Enter a number of 100 or less.",
+    "ko": "100 이하의 숫자를 입력하세요."
+  },
+  {
+    "id": "Enter a number.",
+    "ko": "숫자를 입력하세요."
+  },
+  {
+    "id": "Enter a source path.",
+    "ko": "소스 경로를 입력하세요."
+  },
+  {
+    "id": "Enter a title.",
+    "ko": "제목을 입력하세요."
+  },
+  {
+    "id": "Enter a valid regular expression.",
+    "ko": "유효한 정규 표현식을 입력하세요."
+  },
+  {
+    "id": "Enter a whole number",
+    "ko": "정수를 입력하세요"
+  },
+  {
+    "id": "Enter a whole number of 0 or more.",
+    "ko": "0 이상의 정수를 입력하세요."
+  },
+  {
+    "id": "Enter a whole number of 1 or more.",
+    "ko": "1 이상의 정수를 입력하세요."
+  },
+  {
+    "id": "Enter a whole number of 2 or more.",
+    "ko": "2 이상의 정수를 입력하세요."
+  },
+  {
+    "id": "Exact group name...",
+    "ko": "정확한 그룹 이름 입력…"
+  },
+  {
+    "id": "field_slug",
+    "ko": "field_slug"
+  },
+  {
+    "id": "Filter by group",
+    "ko": "그룹별 필터링"
+  },
+  {
+    "id": "Fix the percent-encoding in the path.",
+    "ko": "경로의 퍼센트 인코딩을 수정하세요."
+  },
+  {
+    "id": "Hidden from search engines until you go live",
+    "ko": "사이트를 공개할 때까지 검색 엔진에 노출되지 않습니다"
+  },
+  {
+    "id": "Hide settings",
+    "ko": "설정 숨기기"
+  },
+  {
+    "id": "Leave",
+    "ko": "나가기"
+  },
+  {
+    "id": "Leave without saving?",
+    "ko": "저장하지 않고 나가시겠습니까?"
+  },
+  {
+    "id": "Maximum characters",
+    "ko": "최대 글자 수"
+  },
+  {
+    "id": "Minimum characters",
+    "ko": "최소 글자 수"
+  },
+  {
+    "id": "More",
+    "ko": "더 보기"
+  },
+  {
+    "id": "Name the field and choose what it accepts.",
+    "ko": "필드 이름을 지정하고 허용할 값을 선택하세요."
+  },
+  {
+    "id": "New 404 errors aren’t recorded because the site configuration sets <0>notFoundLog: false</0>.",
+    "ko": "사이트 설정이 <0>notFoundLog: false</0>이므로 새로운 404 오류가 기록되지 않습니다."
+  },
+  {
+    "id": "New entry",
+    "ko": "새 항목"
+  },
+  {
+    "id": "New version",
+    "ko": "새 버전"
+  },
+  {
+    "id": "No entries",
+    "ko": "항목 없음"
+  },
+  {
+    "id": "No group",
+    "ko": "그룹 없음"
+  },
+  {
+    "id": "No redirects match these filters",
+    "ko": "필터 조건에 맞는 리디렉션이 없습니다"
+  },
+  {
+    "id": "Opens in a new tab",
+    "ko": "새 탭에서 열립니다"
+  },
+  {
+    "id": "Overview",
+    "ko": "개요"
+  },
+  {
+    "id": "Password-Protected Entries ({0})",
+    "ko": "비밀번호로 보호된 항목({0})"
+  },
+  {
+    "id": "Personal",
+    "ko": "개인 설정"
+  },
+  {
+    "id": "Picked up {name}, position {position} of {total}",
+    "ko": "{name} 항목을 선택했습니다. 전체 {total}개 중 {position}번째입니다"
+  },
+  {
+    "id": "Plugin Details",
+    "ko": "플러그인 세부 정보"
+  },
+  {
+    "id": "Plugin Settings",
+    "ko": "플러그인 설정"
+  },
+  {
+    "id": "Refresh cached pages and object cache entries",
+    "ko": "캐시된 페이지와 객체 캐시 항목 새로고침"
+  },
+  {
+    "id": "Remove the .. segments from the path.",
+    "ko": "경로에서 .. 부분을 제거하세요."
+  },
+  {
+    "id": "Removed {fieldLabel}",
+    "ko": "{fieldLabel} 필드를 제거했습니다"
+  },
+  {
+    "id": "Scheduled content was not published",
+    "ko": "예약한 콘텐츠가 게시되지 않았습니다"
+  },
+  {
+    "id": "Search or create {label}",
+    "ko": "{label} 검색 또는 생성"
+  },
+  {
+    "id": "Search or create {label}…",
+    "ko": "{label} 검색 또는 생성…"
+  },
+  {
+    "id": "Show settings",
+    "ko": "설정 보기"
+  },
+  {
+    "id": "Sidebars",
+    "ko": "사이드바"
+  },
+  {
+    "id": "Staging",
+    "ko": "스테이징"
+  },
+  {
+    "id": "Stay",
+    "ko": "이 페이지에 머무르기"
+  },
+  {
+    "id": "Sub-field slugs cannot be changed after creation.",
+    "ko": "하위 필드의 슬러그는 생성 후 변경할 수 없습니다."
+  },
+  {
+    "id": "Term created",
+    "ko": "분류 항목을 생성했습니다"
+  },
+  {
+    "id": "Term updated",
+    "ko": "분류 항목을 업데이트했습니다"
+  },
+  {
+    "id": "These entries are password-protected in WordPress. EmDash has no per-entry passwords, so they were imported as drafts. Review each one before you publish it.",
+    "ko": "WordPress에서 비밀번호로 보호하던 항목입니다. EmDash는 항목별 비밀번호를 지원하지 않아 초안으로 가져왔습니다. 게시하기 전에 각 항목을 검토하세요."
+  },
+  {
+    "id": "This redirect was already deleted.",
+    "ko": "이미 삭제된 리디렉션입니다."
+  },
+  {
+    "id": "Try changing or clearing your filters.",
+    "ko": "필터를 변경하거나 초기화하세요."
+  },
+  {
+    "id": "Type a name above to create a new {singularLabel}.",
+    "ko": "새 {singularLabel} 항목을 만들려면 위에 이름을 입력하세요."
+  },
+  {
+    "id": "Updating guide",
+    "ko": "업데이트 안내"
+  },
+  {
+    "id": "Welcome to {siteName}, {firstName}!",
+    "ko": "{firstName}님, {siteName}에 오신 것을 환영합니다!"
+  },
+  {
+    "id": "Welcome to {siteName}!",
+    "ko": "{siteName}에 오신 것을 환영합니다!"
+  },
+  {
+    "id": "WordPress did not approve the connection, or the approval expired.",
+    "ko": "WordPress가 연결을 승인하지 않았거나 승인이 만료되었습니다."
+  },
+  {
+    "id": "You need admin permissions to view this page.",
+    "ko": "이 페이지를 보려면 관리자 권한이 필요합니다."
+  },
+  {
+    "id": "You're on <0>{current}</0>",
+    "ko": "현재 버전 <0>{current}</0>"
+  },
+  {
+    "id": "Admin",
+    "context": "navigation group",
+    "ko": "사이트 관리"
+  }
+]
