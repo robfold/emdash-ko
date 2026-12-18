@@ -1,0 +1,130 @@
+[
+  {
+    "id": "{0, plural, one {Add # video} other {Add # videos}}",
+    "ko": "{0, plural, one {동영상 #개 추가} other {동영상 #개 추가}}"
+  },
+  {
+    "id": "{label} (dark mode)",
+    "ko": "{label} (다크 모드)"
+  },
+  {
+    "id": "Add caption",
+    "ko": "캡션 추가"
+  },
+  {
+    "id": "Another folder already uses this name. Enter a different one.",
+    "ko": "다른 폴더가 이미 이 이름을 사용하고 있습니다. 다른 이름을 입력하세요."
+  },
+  {
+    "id": "Choose a video from the library or upload a new one.",
+    "ko": "라이브러리에서 동영상을 선택하거나 새로 업로드하세요."
+  },
+  {
+    "id": "Delete video",
+    "ko": "동영상 삭제"
+  },
+  {
+    "id": "Edit caption",
+    "ko": "캡션 편집"
+  },
+  {
+    "id": "Enter a folder name.",
+    "ko": "폴더 이름을 입력하세요."
+  },
+  {
+    "id": "Group media into a folder in the library.",
+    "ko": "라이브러리에서 미디어를 폴더로 묶어 관리하세요."
+  },
+  {
+    "id": "Only images and videos can be uploaded here.",
+    "ko": "여기에는 이미지와 동영상만 업로드할 수 있습니다."
+  },
+  {
+    "id": "Reload page",
+    "ko": "페이지 새로고침"
+  },
+  {
+    "id": "Rename this folder, or delete it.",
+    "ko": "이 폴더의 이름을 바꾸거나 폴더를 삭제하세요."
+  },
+  {
+    "id": "Replace {darkLabel}",
+    "ko": "{darkLabel} 교체"
+  },
+  {
+    "id": "Replace dark mode variant",
+    "ko": "다크 모드용 대체 이미지 교체"
+  },
+  {
+    "id": "Replace video",
+    "ko": "동영상 교체"
+  },
+  {
+    "id": "Save image URL",
+    "ko": "이미지 URL 저장"
+  },
+  {
+    "id": "Select {darkLabel}",
+    "ko": "{darkLabel} 선택"
+  },
+  {
+    "id": "Select dark mode variant",
+    "ko": "다크 모드용 대체 이미지 선택"
+  },
+  {
+    "id": "Select video",
+    "ko": "동영상 선택"
+  },
+  {
+    "id": "Sharing image needs a URL",
+    "ko": "공유 이미지에 URL이 필요합니다"
+  },
+  {
+    "id": "The code editor couldn't load. Save your work, then reload the page.",
+    "ko": "코드 편집기를 불러오지 못했습니다. 작업 내용을 저장한 뒤 페이지를 새로고침하세요."
+  },
+  {
+    "id": "The saved media ID may not work in shared links. Save the image URL to use this file for sharing.",
+    "ko": "저장된 미디어 ID는 공유 링크에서 작동하지 않을 수 있습니다. 이 파일을 공유 이미지로 사용하려면 이미지 URL을 저장하세요."
+  },
+  {
+    "id": "The video is in the Media Library, but this entry is now read-only.",
+    "ko": "동영상은 미디어 라이브러리에 있지만 이 항목이 읽기 전용으로 바뀌었습니다."
+  },
+  {
+    "id": "This video can't be played.",
+    "ko": "이 동영상을 재생할 수 없습니다."
+  },
+  {
+    "id": "Type caption for image (optional)",
+    "ko": "이미지 캡션 입력(선택 사항)"
+  },
+  {
+    "id": "Type caption for video (optional)",
+    "ko": "동영상 캡션 입력(선택 사항)"
+  },
+  {
+    "id": "Upload a video to get started",
+    "ko": "동영상을 업로드하여 시작하세요"
+  },
+  {
+    "id": "Upload files here or move media here from Media Details.",
+    "ko": "이 폴더에 파일을 업로드하거나 ‘미디어 상세 정보’에서 미디어를 이 폴더로 옮기세요."
+  },
+  {
+    "id": "Uploading video…",
+    "ko": "동영상 업로드 중…"
+  },
+  {
+    "id": "Video actions",
+    "ko": "동영상 작업"
+  },
+  {
+    "id": "Video player for {0}",
+    "ko": "‘{0}’ 동영상 플레이어"
+  },
+  {
+    "id": "Video upload failed. Try again.",
+    "ko": "동영상을 업로드하지 못했습니다. 다시 시도하세요."
+  }
+]

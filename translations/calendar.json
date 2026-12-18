@@ -1,0 +1,275 @@
+[
+  {
+    "id": "{0, plural, one {# entry} other {# entries}}",
+    "ko": "{0, plural, one {항목 #개} other {항목 #개}}"
+  },
+  {
+    "id": "{dayLabel}, {entries}",
+    "ko": "{dayLabel}, {entries}"
+  },
+  {
+    "id": "{earlierCount, plural, one {Show # earlier entry} other {Show # earlier entries}}",
+    "ko": "{earlierCount, plural, one {이전 항목 #개 보기} other {이전 항목 #개 보기}}"
+  },
+  {
+    "id": "{hidden, plural, one {# more entry on {date}} other {# more entries on {date}}}",
+    "ko": "{hidden, plural, one {{date}에 항목 #개 더 있음} other {{date}에 항목 #개 더 있음}}"
+  },
+  {
+    "id": "{hidden, plural, one {+# more} other {+# more}}",
+    "ko": "{hidden, plural, one {+#개} other {+#개}}"
+  },
+  {
+    "id": "{lateness} late",
+    "ko": "{lateness} 지연"
+  },
+  {
+    "id": "{siteZone} · Your time: {viewerZone}",
+    "ko": "{siteZone} · 내 시간대 {viewerZone}"
+  },
+  {
+    "id": "{state} · {when}",
+    "ko": "{state} · {when}"
+  },
+  {
+    "id": "{state}, {lateness} late, {time}:",
+    "ko": "{state}, {lateness} 지연, {time}"
+  },
+  {
+    "id": "{state}, {time}:",
+    "ko": "{state}, {time}"
+  },
+  {
+    "id": "{title} is a draft again.",
+    "ko": "‘{title}’ 항목이 다시 초안으로 돌아갔습니다."
+  },
+  {
+    "id": "{title} is now live.",
+    "ko": "‘{title}’ 게시 완료"
+  },
+  {
+    "id": "{title} now goes live {when}.",
+    "ko": "‘{title}’의 새 게시 예정 시각은 {when}입니다."
+  },
+  {
+    "id": "Agenda",
+    "ko": "일정 목록"
+  },
+  {
+    "id": "Check your connection and try again.",
+    "ko": "연결 상태를 확인한 뒤 다시 시도하세요."
+  },
+  {
+    "id": "Could not load the calendar",
+    "ko": "캘린더를 불러오지 못했습니다"
+  },
+  {
+    "id": "Could not load this entry's details.",
+    "ko": "이 항목의 세부 정보를 불러오지 못했습니다."
+  },
+  {
+    "id": "Could not publish",
+    "ko": "게시하지 못했습니다"
+  },
+  {
+    "id": "Could not remove the schedule",
+    "ko": "예약을 취소하지 못했습니다"
+  },
+  {
+    "id": "Filter",
+    "ko": "필터"
+  },
+  {
+    "id": "Filter: {activeCount} selected",
+    "ko": "필터 {activeCount}개 선택됨"
+  },
+  {
+    "id": "Go live {countdown}",
+    "ko": "{countdown} 게시 예정"
+  },
+  {
+    "id": "Goes live",
+    "ko": "게시 예정 시각"
+  },
+  {
+    "id": "Goes live {countdown}",
+    "ko": "{countdown} 게시 예정"
+  },
+  {
+    "id": "Hide earlier entries",
+    "ko": "이전 항목 숨기기"
+  },
+  {
+    "id": "Last edited",
+    "ko": "마지막 편집"
+  },
+  {
+    "id": "Later entries weren't loaded. The range has more entries than the calendar can show.",
+    "ko": "캘린더에 표시할 수 있는 항목 수를 넘어 이후 항목은 불러오지 못했습니다."
+  },
+  {
+    "id": "Month",
+    "ko": "월별 보기"
+  },
+  {
+    "id": "Next month",
+    "ko": "다음 달"
+  },
+  {
+    "id": "No entries match these filters",
+    "ko": "필터 조건에 맞는 항목이 없습니다"
+  },
+  {
+    "id": "No loaded entries match these filters",
+    "ko": "불러온 항목 중 필터 조건에 맞는 항목이 없습니다"
+  },
+  {
+    "id": "Not loaded",
+    "ko": "불러오지 못함"
+  },
+  {
+    "id": "Nothing else is scheduled this month.",
+    "ko": "이번 달에 예약된 다른 항목이 없습니다."
+  },
+  {
+    "id": "Nothing on this day.",
+    "ko": "이 날짜에는 항목이 없습니다."
+  },
+  {
+    "id": "Nothing published or scheduled in {monthTitle}",
+    "ko": "{monthTitle}에 게시했거나 게시를 예약한 항목이 없습니다"
+  },
+  {
+    "id": "Now · {time}",
+    "ko": "현재 · {time}"
+  },
+  {
+    "id": "Open in editor",
+    "ko": "편집기에서 열기"
+  },
+  {
+    "id": "Overdue",
+    "ko": "게시 지연"
+  },
+  {
+    "id": "Overdue · {lateness}",
+    "ko": "게시 지연 · {lateness}"
+  },
+  {
+    "id": "Preview changes",
+    "ko": "변경 사항 미리보기"
+  },
+  {
+    "id": "Previous month",
+    "ko": "이전 달"
+  },
+  {
+    "id": "Published {liveSince}",
+    "ko": "{liveSince}에 게시됨"
+  },
+  {
+    "id": "Publishing",
+    "ko": "게시 중"
+  },
+  {
+    "id": "Reschedule",
+    "ko": "예약 변경"
+  },
+  {
+    "id": "Rescheduled",
+    "ko": "예약 변경됨"
+  },
+  {
+    "id": "Schedule removed",
+    "ko": "예약 취소됨"
+  },
+  {
+    "id": "Scheduled changes",
+    "ko": "예약된 변경 사항"
+  },
+  {
+    "id": "Scheduled entries appear here with their publish time.",
+    "ko": "예약한 항목은 게시 예정 시각과 함께 여기에 표시됩니다."
+  },
+  {
+    "id": "State",
+    "ko": "상태"
+  },
+  {
+    "id": "The calendar shows the first {maxEntries}, which end on {cutOffDay}.",
+    "ko": "캘린더에는 {cutOffDay}까지의 첫 {maxEntries}개 항목이 표시됩니다."
+  },
+  {
+    "id": "The calendar shows the first {maxEntries}.",
+    "ko": "캘린더에는 첫 {maxEntries}개 항목이 표시됩니다."
+  },
+  {
+    "id": "The range has more entries than the calendar can show.",
+    "ko": "이 기간의 항목 수가 캘린더에 표시할 수 있는 한도를 넘었습니다."
+  },
+  {
+    "id": "The scheduled changes to {title} stay as a draft.",
+    "ko": "‘{title}’의 예약된 변경 사항은 초안으로 남습니다."
+  },
+  {
+    "id": "This day wasn't loaded. The range has more entries than the calendar can show.",
+    "ko": "캘린더에 표시할 수 있는 항목 수를 넘어 이 날짜의 항목은 불러오지 못했습니다."
+  },
+  {
+    "id": "This entry was due {lateness} but hasn't published. Scheduled publishing may not be running.",
+    "ko": "이 항목은 {lateness}에 게시될 예정이었지만 아직 게시되지 않았습니다. 예약 게시 기능이 작동하지 않을 수 있습니다."
+  },
+  {
+    "id": "This month wasn't loaded",
+    "ko": "이번 달의 항목을 불러오지 못했습니다"
+  },
+  {
+    "id": "This range has more than {maxEntries} entries",
+    "ko": "이 기간에 항목이 {maxEntries}개 넘게 있습니다"
+  },
+  {
+    "id": "Times are in {zoneName}.",
+    "ko": "시각은 {zoneName} 기준입니다."
+  },
+  {
+    "id": "Times are in {zoneName}. Your browser uses {viewerZoneName}.",
+    "ko": "시각은 {zoneName} 기준입니다. 브라우저 시간대는 {viewerZoneName}입니다."
+  },
+  {
+    "id": "Today",
+    "ko": "오늘"
+  },
+  {
+    "id": "Tomorrow",
+    "ko": "내일"
+  },
+  {
+    "id": "Translations:",
+    "ko": "번역"
+  },
+  {
+    "id": "Update scheduled",
+    "ko": "변경 사항 게시 예약됨"
+  },
+  {
+    "id": "View live",
+    "ko": "게시본 보기"
+  },
+  {
+    "id": "Was due",
+    "ko": "원래 게시 예정 시각"
+  },
+  {
+    "id": "You don't have permission to view the calendar.",
+    "ko": "캘린더를 볼 권한이 없습니다."
+  },
+  {
+    "id": "Your time: {viewerTime}",
+    "ko": "내 시간대 기준 {viewerTime}"
+  },
+  {
+    "id": "Update",
+    "context": "A published entry's scheduled changes",
+    "ko": "변경 사항"
+  }
+]

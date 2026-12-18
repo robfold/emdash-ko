@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Actions for {0}",
+    "ko": "{0} 작업"
+  },
+  {
+    "id": "Choose which date appears in the content list.",
+    "ko": "콘텐츠 목록에 표시할 날짜를 선택하세요."
+  },
+  {
+    "id": "Date column source",
+    "ko": "날짜 열 기준"
+  },
+  {
+    "id": "Drag to set the default order in the sidebar.",
+    "ko": "드래그하여 사이드바의 기본 순서를 정하세요."
+  },
+  {
+    "id": "Last updated (default)",
+    "ko": "마지막 업데이트(기본값)"
+  },
+  {
+    "id": "Removes the sidebar entry, command palette link, dashboard quick action, and dashboard Content card row; entries stay reachable by URL, API, and plugins",
+    "ko": "사이드바 항목, 명령 팔레트 링크, 대시보드 바로 가기와 콘텐츠 카드의 해당 행을 제거합니다. URL, API, 플러그인으로는 계속 항목에 접근할 수 있습니다."
+  }
+]

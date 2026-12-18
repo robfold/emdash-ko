@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Autoresponder subject and body are required",
+    "ko": "자동 회신 제목과 본문을 입력해야 합니다"
+  },
+  {
+    "id": "Daily digest",
+    "ko": "일일 요약"
+  },
+  {
+    "id": "Digest hour (UTC)",
+    "ko": "요약 발송 시각(UTC)"
+  },
+  {
+    "id": "Send a daily summary to the notification recipients instead of an email for each submission. Email must be configured.",
+    "ko": "제출할 때마다 이메일을 보내는 대신 알림 수신자에게 하루치 요약을 보냅니다. 이메일 설정이 필요합니다."
+  },
+  {
+    "id": "Send an autoresponder",
+    "ko": "자동 회신 보내기"
+  },
+  {
+    "id": "Send a reply to the first email field in the form. Email must be configured.",
+    "ko": "양식의 첫 번째 이메일 필드에 입력한 주소로 회신을 보냅니다. 이메일 설정이 필요합니다."
+  },
+  {
+    "id": "Autoresponder subject",
+    "ko": "자동 회신 제목"
+  },
+  {
+    "id": "Autoresponder body",
+    "ko": "자동 회신 본문"
+  },
+  {
+    "id": "Webhook URL (optional)",
+    "ko": "웹훅 URL(선택 사항)"
+  },
+  {
+    "id": "Always visible",
+    "ko": "항상 표시"
+  },
+  {
+    "id": "Unnamed field",
+    "ko": "이름 없는 필드"
+  },
+  {
+    "id": "Placeholder",
+    "ko": "입력 예시"
+  },
+  {
+    "id": "Help text",
+    "ko": "도움말"
+  },
+  {
+    "id": "Default value",
+    "ko": "기본값"
+  },
+  {
+    "id": "Show when field",
+    "ko": "표시 조건 필드"
+  },
+  {
+    "id": "Condition operator",
+    "ko": "조건 연산자"
+  },
+  {
+    "id": "Equals",
+    "ko": "같음"
+  },
+  {
+    "id": "Does not equal",
+    "ko": "같지 않음"
+  },
+  {
+    "id": "Is filled",
+    "ko": "값이 있음"
+  },
+  {
+    "id": "Is empty",
+    "ko": "비어 있음"
+  },
+  {
+    "id": "Condition value",
+    "ko": "조건값"
+  },
+  {
+    "id": "Atmosphere Handle",
+    "ko": "Atmosphere 핸들"
+  },
+  {
+    "id": "Connecting...",
+    "ko": "연결 중…"
+  },
+  {
+    "id": "Failed to start AT Protocol login",
+    "ko": "AT Protocol 로그인을 시작하지 못했습니다"
+  },
+  {
+    "id": "Sign in with your Bluesky/Atmosphere handle",
+    "ko": "Bluesky 또는 Atmosphere 핸들로 로그인"
+  }
+]

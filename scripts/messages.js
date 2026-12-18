@@ -59,39 +59,45 @@ export function catalog(en, ko) {
   return rows;
 }
 
-export function addDrafts(rows, batch, filename) {
+export function addTranslations(rows, batch, filename) {
   assert(Array.isArray(batch) && batch.length > 0, filename);
   for (const item of batch) {
     const k = key(item.id, item.context);
     const row = rows.get(k);
     assert(row, '원문 또는 문맥을 확인하세요. ' + k);
-    assert(!row.current && !row.file, '이미 번역 또는 초안이 있습니다. ' + k);
+    assert(!row.file, '번역이 중복됩니다. ' + k);
+    assert.equal(item.previous ?? '', row.current, '기존 번역이 다릅니다. 원본을 확인하세요. ' + k);
+    assert.notEqual(item.ko, row.current, '원본과 같은 번역입니다. 이 항목을 제외하세요. ' + k);
     assert.deepEqual(Object.keys(item).sort(), [
-      ...(row.context ? ['context'] : []), 'id', 'ko', ...(row.source !== row.id ? ['source'] : [])
+      ...(row.context ? ['context'] : []), 'id', 'ko', ...(row.current ? ['previous'] : []), ...(row.source !== row.id ? ['source'] : [])
     ], '필드를 확인하세요. ' + k);
     if (row.source !== row.id) assert.equal(item.source, row.source, '영어 원문이 변경됐습니다. ' + k);
     try { validate(row.source, item.ko); }
     catch (error) { throw new Error(filename + ' ' + k + ' — ' + error.message, { cause: error }); }
     row.file = filename;
-    row.draft = item.ko;
+    row.translated = item.ko;
   }
 }
 
-// Keep upstream formatting, order, source references and existing translations byte-for-byte.
+// Keep upstream formatting, order, source references and untouched translations byte-for-byte.
 export function renderPO(ko, rows) {
   const output = ko.split('\n\n').map(block => {
-    if (!block.trimEnd().endsWith('\nmsgstr ""')) return block;
+    if (!block.trim()) return block;
     const [m] = readPO(block);
     if (!m) return block;
     const row = rows.get(key(m.msgid, m.msgctxt));
-    if (!row?.draft) return block;
-    return block.replace(/\nmsgstr ""(?=\n?$)/, () => '\nmsgstr ' + JSON.stringify(row.draft));
+    if (!row?.translated) return block;
+    return block.replace(/\nmsgstr "[^\n]*"(?:\n"[^\n]*")*(?=\n?$)/, () => '\nmsgstr ' + JSON.stringify(row.translated));
   }).join('\n\n');
   const check = readPO(output);
   assert.equal(check.length, rows.size);
   for (const m of check) {
     const row = rows.get(key(m.msgid, m.msgctxt));
-    assert.equal(m.msgstr[0], row.draft ?? row.current, m.msgid);
+    assert.equal(m.msgstr[0], row.translated ?? row.current, m.msgid);
+    if (m.msgstr[0]) {
+      try { validate(row.source, m.msgstr[0]); }
+      catch (error) { throw new Error(m.msgid + ' — ' + error.message, { cause: error }); }
+    }
   }
   return output;
 }

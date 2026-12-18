@@ -1,0 +1,462 @@
+[
+  {
+    "id": "Add scripts and styles to your site's pages",
+    "ko": "사이트 페이지에 스크립트와 스타일 추가"
+  },
+  {
+    "id": "Collection \"{slug}\" not found",
+    "ko": "‘{slug}’ 컬렉션을 찾을 수 없습니다."
+  },
+  {
+    "id": "Couldn't save your sidebars",
+    "ko": "사이드바를 저장하지 못했습니다"
+  },
+  {
+    "id": "Deliver all email your site sends",
+    "ko": "사이트에서 보내는 모든 이메일 전송"
+  },
+  {
+    "id": "Failed to activate block type version",
+    "ko": "블록 유형 버전을 활성화하지 못했습니다."
+  },
+  {
+    "id": "Failed to add term to entries",
+    "ko": "콘텐츠 항목에 분류 항목을 추가하지 못했습니다."
+  },
+  {
+    "id": "Failed to add the comment",
+    "ko": "편집 의견을 추가하지 못했습니다"
+  },
+  {
+    "id": "Failed to analyze file",
+    "ko": "파일을 분석하지 못했습니다."
+  },
+  {
+    "id": "Failed to change the domain",
+    "ko": "도메인을 변경하지 못했습니다."
+  },
+  {
+    "id": "Failed to check for updates",
+    "ko": "업데이트를 확인하지 못했습니다."
+  },
+  {
+    "id": "Failed to compare revisions",
+    "ko": "버전을 비교하지 못했습니다."
+  },
+  {
+    "id": "Failed to create allowed domain",
+    "ko": "허용 도메인을 추가하지 못했습니다."
+  },
+  {
+    "id": "Failed to create API token",
+    "ko": "API 토큰을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create block type",
+    "ko": "블록 유형을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create byline",
+    "ko": "저자 정보를 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create byline translation",
+    "ko": "저자 정보 번역을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create collection",
+    "ko": "컬렉션을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create content",
+    "ko": "콘텐츠를 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create menu",
+    "ko": "메뉴를 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create menu item",
+    "ko": "메뉴 항목을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create menu translation",
+    "ko": "메뉴 번역을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create redirect",
+    "ko": "리디렉션을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create relation",
+    "ko": "관계를 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create taxonomy",
+    "ko": "분류를 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create term translation",
+    "ko": "분류 항목 번역을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create widget",
+    "ko": "위젯을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to create widget area",
+    "ko": "위젯 영역을 생성하지 못했습니다."
+  },
+  {
+    "id": "Failed to delete the comment",
+    "ko": "편집 의견을 삭제하지 못했습니다"
+  },
+  {
+    "id": "Failed to delete the thread",
+    "ko": "스레드를 삭제하지 못했습니다"
+  },
+  {
+    "id": "Failed to discard draft",
+    "ko": "초안을 폐기하지 못했습니다."
+  },
+  {
+    "id": "Failed to duplicate content",
+    "ko": "콘텐츠를 복제하지 못했습니다."
+  },
+  {
+    "id": "Failed to edit the comment",
+    "ko": "편집 의견을 수정하지 못했습니다"
+  },
+  {
+    "id": "Failed to email users",
+    "ko": "사용자에게 이메일을 보내지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch 404 summary",
+    "ko": "404 오류 요약을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch allowed domains",
+    "ko": "허용된 도메인 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch API tokens",
+    "ko": "API 토큰 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch block type",
+    "ko": "블록 유형을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch block types",
+    "ko": "블록 유형 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch byline",
+    "ko": "저자 정보를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch byline translations",
+    "ko": "저자 정보 번역을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch bylines",
+    "ko": "저자 정보 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch collections",
+    "ko": "컬렉션 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch comment",
+    "ko": "댓글을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch comment counts",
+    "ko": "댓글 수를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch comments",
+    "ko": "댓글 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch content",
+    "ko": "콘텐츠를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch content authors",
+    "ko": "콘텐츠 작성자를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch fields",
+    "ko": "필드 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch menu",
+    "ko": "메뉴를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch menu translations",
+    "ko": "메뉴 번역을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch menus",
+    "ko": "메뉴 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch orphaned tables",
+    "ko": "연결이 끊긴 테이블을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch passkeys",
+    "ko": "패스키를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch redirects",
+    "ko": "리디렉션 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch reference children",
+    "ko": "하위 참조 항목을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch reference parents",
+    "ko": "상위 참조 항목을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch relation",
+    "ko": "관계를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch relations",
+    "ko": "관계 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch revision editors",
+    "ko": "버전별 편집자 정보를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch revisions",
+    "ko": "버전 기록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch taxonomies",
+    "ko": "분류 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch term translations",
+    "ko": "분류 항목 번역을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch the site domain",
+    "ko": "사이트 도메인을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch theme",
+    "ko": "테마를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch translations",
+    "ko": "번역을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch trashed content",
+    "ko": "휴지통의 콘텐츠를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch users",
+    "ko": "사용자 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch widget area",
+    "ko": "위젯 영역을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch widget areas",
+    "ko": "위젯 영역 목록을 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to fetch widget components",
+    "ko": "위젯 구성 요소를 가져오지 못했습니다."
+  },
+  {
+    "id": "Failed to find people to mention",
+    "ko": "멘션할 사용자를 찾지 못했습니다"
+  },
+  {
+    "id": "Failed to import",
+    "ko": "가져오기에 실패했습니다."
+  },
+  {
+    "id": "Failed to invalidate cache",
+    "ko": "캐시를 무효화하지 못했습니다."
+  },
+  {
+    "id": "Failed to invite user",
+    "ko": "사용자를 초대하지 못했습니다."
+  },
+  {
+    "id": "Failed to load comments",
+    "ko": "편집 의견을 불러오지 못했습니다"
+  },
+  {
+    "id": "Failed to load the calendar",
+    "ko": "캘린더를 불러오지 못했습니다"
+  },
+  {
+    "id": "Failed to probe URL",
+    "ko": "URL을 확인하지 못했습니다."
+  },
+  {
+    "id": "Failed to publish content",
+    "ko": "콘텐츠를 게시하지 못했습니다."
+  },
+  {
+    "id": "Failed to register orphaned table",
+    "ko": "연결이 끊긴 테이블을 등록하지 못했습니다."
+  },
+  {
+    "id": "Failed to reorder menu items",
+    "ko": "메뉴 항목의 순서를 변경하지 못했습니다."
+  },
+  {
+    "id": "Failed to reorder terms",
+    "ko": "분류 항목의 순서를 변경하지 못했습니다."
+  },
+  {
+    "id": "Failed to reply",
+    "ko": "답글을 남기지 못했습니다"
+  },
+  {
+    "id": "Failed to save a recovery revision",
+    "ko": "복구용 버전을 저장하지 못했습니다"
+  },
+  {
+    "id": "Failed to save sidebar layout",
+    "ko": "사이드바 레이아웃을 저장하지 못했습니다."
+  },
+  {
+    "id": "Failed to schedule content",
+    "ko": "콘텐츠 게시를 예약하지 못했습니다."
+  },
+  {
+    "id": "Failed to unpublish content",
+    "ko": "콘텐츠 게시를 취소하지 못했습니다."
+  },
+  {
+    "id": "Failed to unschedule content",
+    "ko": "콘텐츠 게시 예약을 취소하지 못했습니다."
+  },
+  {
+    "id": "Failed to update allowed domain",
+    "ko": "허용 도메인을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update block type",
+    "ko": "블록 유형을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update byline",
+    "ko": "저자 정보를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update collection",
+    "ko": "컬렉션을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update comment positions",
+    "ko": "편집 의견 위치를 업데이트하지 못했습니다"
+  },
+  {
+    "id": "Failed to update comment status",
+    "ko": "댓글 상태를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update content",
+    "ko": "콘텐츠를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update field",
+    "ko": "필드를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update menu",
+    "ko": "메뉴를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update menu item",
+    "ko": "메뉴 항목을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update redirect",
+    "ko": "리디렉션을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update relation",
+    "ko": "관계를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update term",
+    "ko": "분류 항목을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update the thread",
+    "ko": "스레드를 업데이트하지 못했습니다"
+  },
+  {
+    "id": "Failed to update user",
+    "ko": "사용자 정보를 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Failed to update widget",
+    "ko": "위젯을 업데이트하지 못했습니다."
+  },
+  {
+    "id": "Invite validation failed",
+    "ko": "초대 유효성 검사에 실패했습니다."
+  },
+  {
+    "id": "Marketplace search failed",
+    "ko": "마켓플레이스 검색에 실패했습니다."
+  },
+  {
+    "id": "Plugin \"{id}\" not found in marketplace",
+    "ko": "마켓플레이스에서 ‘{id}’ 플러그인을 찾을 수 없습니다."
+  },
+  {
+    "id": "Read and change email your site sends",
+    "ko": "사이트에서 보내는 이메일 읽기 및 변경"
+  },
+  {
+    "id": "Revision not found: {revisionId}",
+    "ko": "버전 ID {revisionId}에 해당하는 버전을 찾을 수 없습니다."
+  },
+  {
+    "id": "Send email through your site",
+    "ko": "사이트를 통해 이메일 보내기"
+  },
+  {
+    "id": "Signup completion failed",
+    "ko": "가입을 완료하지 못했습니다."
+  },
+  {
+    "id": "Signup request failed",
+    "ko": "가입 요청에 실패했습니다."
+  },
+  {
+    "id": "Theme \"{id}\" not found",
+    "ko": "‘{id}’ 테마를 찾을 수 없습니다."
+  },
+  {
+    "id": "Theme search failed",
+    "ko": "테마 검색에 실패했습니다."
+  },
+  {
+    "id": "Token verification failed",
+    "ko": "토큰 검증에 실패했습니다."
+  },
+  {
+    "id": "User not found: {id}",
+    "ko": "ID가 {id}인 사용자를 찾을 수 없습니다."
+  }
+]

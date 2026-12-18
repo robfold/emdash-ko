@@ -2,7 +2,7 @@
   "name": "emdash-ko",
   "version": "0.0.0",
   "private": true,
-  "description": "EmDash 관리자 화면의 한국어 번역과 검수",
+  "description": "롭폴드 EmDash 한국어판 번역과 검수",
   "license": "MIT",
   "type": "module",
   "engines": { "node": ">=22" },
@@ -10,6 +10,7 @@
     "test": "node --test && node scripts/catalog.js check",
     "build": "node scripts/catalog.js build",
     "list": "node scripts/catalog.js list",
+    "compare": "node scripts/catalog.js compare",
     "sync": "node scripts/catalog.js sync"
   },
   "dependencies": {

@@ -1,0 +1,495 @@
+[
+  {
+    "id": "{count, plural, one {# block} other {# blocks}}",
+    "ko": "{count, plural, one {블록 #개} other {블록 #개}}"
+  },
+  {
+    "id": "{count, plural, one {# entry} other {# entries}}",
+    "ko": "{count, plural, one {항목 #개} other {항목 #개}}"
+  },
+  {
+    "id": "{dayLabel}, {timeLabel}",
+    "ko": "{dayLabel} {timeLabel}"
+  },
+  {
+    "id": "{hiddenCount, plural, one {Show # more} other {Show # more}}",
+    "ko": "{hiddenCount, plural, one {#개 더 보기} other {#개 더 보기}}"
+  },
+  {
+    "id": "{label}, {restored}",
+    "ko": "{label}, {restored}"
+  },
+  {
+    "id": "{others, plural, one {# other person} other {# other people}}",
+    "ko": "{others, plural, one {외 #명} other {외 #명}}"
+  },
+  {
+    "id": "{when}, {author}",
+    "ko": "{when}, {author}"
+  },
+  {
+    "id": "{when}, Current version, {author}",
+    "ko": "{when}, 현재 버전, {author}"
+  },
+  {
+    "id": "{when}, Current version, Published, {author}",
+    "ko": "{when}, 현재 버전, 게시됨, {author}"
+  },
+  {
+    "id": "{when}, Published, {author}",
+    "ko": "{when}, 게시됨, {author}"
+  },
+  {
+    "id": "Added “{snippet}”",
+    "ko": "‘{snippet}’ 추가"
+  },
+  {
+    "id": "Added {label}",
+    "ko": "{label} 추가"
+  },
+  {
+    "id": "Added a code block",
+    "ko": "코드 블록 추가"
+  },
+  {
+    "id": "Added a divider",
+    "ko": "구분선 추가"
+  },
+  {
+    "id": "Added a gallery",
+    "ko": "갤러리 추가"
+  },
+  {
+    "id": "Added a heading",
+    "ko": "제목 추가"
+  },
+  {
+    "id": "Added a list item",
+    "ko": "목록 항목 추가"
+  },
+  {
+    "id": "Added a paragraph",
+    "ko": "단락 추가"
+  },
+  {
+    "id": "Added a quote",
+    "ko": "인용문 추가"
+  },
+  {
+    "id": "Added a table",
+    "ko": "표 추가"
+  },
+  {
+    "id": "Added a video",
+    "ko": "동영상 추가"
+  },
+  {
+    "id": "Added an embed",
+    "ko": "임베드 추가"
+  },
+  {
+    "id": "Added an HTML block",
+    "ko": "HTML 블록 추가"
+  },
+  {
+    "id": "Added an image",
+    "ko": "이미지 추가"
+  },
+  {
+    "id": "Added:",
+    "ko": "추가됨"
+  },
+  {
+    "id": "Anything typed into the changed fields during the restore will be lost.",
+    "ko": "복원 중에 변경 대상 필드에 입력한 내용은 사라집니다."
+  },
+  {
+    "id": "Back to editing",
+    "ko": "편집으로 돌아가기"
+  },
+  {
+    "id": "Back to editing (Esc)",
+    "ko": "편집으로 돌아가기(Esc)"
+  },
+  {
+    "id": "Back to editing.",
+    "ko": "편집으로 돌아왔습니다."
+  },
+  {
+    "id": "Changed {label}",
+    "ko": "{label} 변경"
+  },
+  {
+    "id": "Changed a divider",
+    "ko": "구분선 변경"
+  },
+  {
+    "id": "Changed a gallery",
+    "ko": "갤러리 변경"
+  },
+  {
+    "id": "Changed a video",
+    "ko": "동영상 변경"
+  },
+  {
+    "id": "Changed an embed",
+    "ko": "임베드 변경"
+  },
+  {
+    "id": "Changed an image",
+    "ko": "이미지 변경"
+  },
+  {
+    "id": "Changed the slug to “{slug}”",
+    "ko": "슬러그 변경(새 값 ‘{slug}’)"
+  },
+  {
+    "id": "Changed the style of “{snippet}”",
+    "ko": "‘{snippet}’ 스타일 변경"
+  },
+  {
+    "id": "Changed the style of a heading",
+    "ko": "제목 스타일 변경"
+  },
+  {
+    "id": "Changed the style of a list item",
+    "ko": "목록 항목 스타일 변경"
+  },
+  {
+    "id": "Changed the style of a paragraph",
+    "ko": "단락 스타일 변경"
+  },
+  {
+    "id": "Changed the style of a quote",
+    "ko": "인용문 스타일 변경"
+  },
+  {
+    "id": "Changed the title",
+    "ko": "제목 변경"
+  },
+  {
+    "id": "Changed:",
+    "ko": "변경됨"
+  },
+  {
+    "id": "Changes in this version",
+    "ko": "이 버전에서 변경된 내용"
+  },
+  {
+    "id": "Cleared {label}",
+    "ko": "{label} 비우기"
+  },
+  {
+    "id": "Couldn't load this version. Back to editing.",
+    "ko": "해당 버전을 불러오지 못해 편집으로 돌아왔습니다."
+  },
+  {
+    "id": "Couldn't load versions",
+    "ko": "버전을 불러오지 못했습니다"
+  },
+  {
+    "id": "Current version",
+    "ko": "현재 버전"
+  },
+  {
+    "id": "Earliest saved version",
+    "ko": "가장 오래된 저장 버전"
+  },
+  {
+    "id": "Edited “{snippet}”",
+    "ko": "‘{snippet}’ 편집"
+  },
+  {
+    "id": "Edited {label}",
+    "ko": "{label} 편집"
+  },
+  {
+    "id": "Edited a code block",
+    "ko": "코드 블록 편집"
+  },
+  {
+    "id": "Edited a heading",
+    "ko": "제목 편집"
+  },
+  {
+    "id": "Edited a list item",
+    "ko": "목록 항목 편집"
+  },
+  {
+    "id": "Edited a paragraph",
+    "ko": "단락 편집"
+  },
+  {
+    "id": "Edited a quote",
+    "ko": "인용문 편집"
+  },
+  {
+    "id": "Edited a table",
+    "ko": "표 편집"
+  },
+  {
+    "id": "Edited an HTML block",
+    "ko": "HTML 블록 편집"
+  },
+  {
+    "id": "Edited an image caption",
+    "ko": "이미지 캡션 편집"
+  },
+  {
+    "id": "Edited an image description",
+    "ko": "이미지 설명 편집"
+  },
+  {
+    "id": "First version",
+    "ko": "첫 버전"
+  },
+  {
+    "id": "Image replaced:",
+    "ko": "이미지 교체됨"
+  },
+  {
+    "id": "Moved “{snippet}”",
+    "ko": "‘{snippet}’ 이동"
+  },
+  {
+    "id": "Moved a code block",
+    "ko": "코드 블록 이동"
+  },
+  {
+    "id": "Moved a divider",
+    "ko": "구분선 이동"
+  },
+  {
+    "id": "Moved a gallery",
+    "ko": "갤러리 이동"
+  },
+  {
+    "id": "Moved a heading",
+    "ko": "제목 이동"
+  },
+  {
+    "id": "Moved a list item",
+    "ko": "목록 항목 이동"
+  },
+  {
+    "id": "Moved a paragraph",
+    "ko": "단락 이동"
+  },
+  {
+    "id": "Moved a quote",
+    "ko": "인용문 이동"
+  },
+  {
+    "id": "Moved a table",
+    "ko": "표 이동"
+  },
+  {
+    "id": "Moved a video",
+    "ko": "동영상 이동"
+  },
+  {
+    "id": "Moved an embed",
+    "ko": "임베드 이동"
+  },
+  {
+    "id": "Moved an HTML block",
+    "ko": "HTML 블록 이동"
+  },
+  {
+    "id": "Moved an image",
+    "ko": "이미지 이동"
+  },
+  {
+    "id": "Newer version",
+    "ko": "다음 버전"
+  },
+  {
+    "id": "No changes",
+    "ko": "변경 사항 없음"
+  },
+  {
+    "id": "No versions yet",
+    "ko": "아직 저장된 버전이 없습니다"
+  },
+  {
+    "id": "Not recorded in this version",
+    "ko": "이 버전에 기록되지 않음"
+  },
+  {
+    "id": "Older version",
+    "ko": "이전 버전"
+  },
+  {
+    "id": "On",
+    "ko": "켜짐"
+  },
+  {
+    "id": "Removed “{snippet}”",
+    "ko": "‘{snippet}’ 제거"
+  },
+  {
+    "id": "Removed a code block",
+    "ko": "코드 블록 제거"
+  },
+  {
+    "id": "Removed a divider",
+    "ko": "구분선 제거"
+  },
+  {
+    "id": "Removed a gallery",
+    "ko": "갤러리 제거"
+  },
+  {
+    "id": "Removed a heading",
+    "ko": "제목 제거"
+  },
+  {
+    "id": "Removed a list item",
+    "ko": "목록 항목 제거"
+  },
+  {
+    "id": "Removed a paragraph",
+    "ko": "단락 제거"
+  },
+  {
+    "id": "Removed a quote",
+    "ko": "인용문 제거"
+  },
+  {
+    "id": "Removed a table",
+    "ko": "표 제거"
+  },
+  {
+    "id": "Removed a video",
+    "ko": "동영상 제거"
+  },
+  {
+    "id": "Removed an embed",
+    "ko": "임베드 제거"
+  },
+  {
+    "id": "Removed an HTML block",
+    "ko": "HTML 블록 제거"
+  },
+  {
+    "id": "Removed an image",
+    "ko": "이미지 제거"
+  },
+  {
+    "id": "Removed the slug",
+    "ko": "슬러그 제거"
+  },
+  {
+    "id": "Removed:",
+    "ko": "삭제됨"
+  },
+  {
+    "id": "Replaced an image",
+    "ko": "이미지 교체"
+  },
+  {
+    "id": "Restore this version?",
+    "ko": "이 버전을 복원하시겠습니까?"
+  },
+  {
+    "id": "Restored an earlier version",
+    "ko": "이전 버전 복원"
+  },
+  {
+    "id": "Restored from {restoredDate}",
+    "ko": "{restoredDate} 버전에서 복원"
+  },
+  {
+    "id": "Restored the version from {date}",
+    "ko": "{date} 버전 복원"
+  },
+  {
+    "id": "Restoring…",
+    "ko": "복원 중…"
+  },
+  {
+    "id": "Same as current version",
+    "ko": "현재 버전과 동일"
+  },
+  {
+    "id": "Show changes",
+    "ko": "변경 사항 보기"
+  },
+  {
+    "id": "Show older versions",
+    "ko": "이전 버전 더 보기"
+  },
+  {
+    "id": "Style changed:",
+    "ko": "스타일 변경됨"
+  },
+  {
+    "id": "That version is no longer available. Back to editing.",
+    "ko": "해당 버전을 더 이상 볼 수 없어 편집으로 돌아왔습니다."
+  },
+  {
+    "id": "The version from {when} becomes your draft and goes live at the scheduled time.",
+    "ko": "{when} 버전을 초안으로 복원합니다. 예약한 시각에 자동으로 게시됩니다."
+  },
+  {
+    "id": "The version from {when} becomes your draft. The live site won't change until you publish.",
+    "ko": "{when} 버전을 초안으로 복원합니다. 게시하기 전까지 사이트에 반영되지 않습니다."
+  },
+  {
+    "id": "The version from {when} is now your draft. It goes live at the scheduled time.",
+    "ko": "{when} 버전을 초안으로 복원했습니다. 예약한 시각에 자동으로 게시됩니다."
+  },
+  {
+    "id": "The version from {when} is now your draft. Publish when you're ready.",
+    "ko": "{when} 버전을 초안으로 복원했습니다. 준비가 되면 게시하세요."
+  },
+  {
+    "id": "This version can't be shown.",
+    "ko": "이 버전을 표시할 수 없습니다."
+  },
+  {
+    "id": "Turned off {label}",
+    "ko": "{label} 끄기"
+  },
+  {
+    "id": "Turned on {label}",
+    "ko": "{label} 켜기"
+  },
+  {
+    "id": "Unknown author",
+    "ko": "알 수 없는 작성자"
+  },
+  {
+    "id": "Version from {when}",
+    "ko": "{when} 버전"
+  },
+  {
+    "id": "Version restored",
+    "ko": "버전 복원됨"
+  },
+  {
+    "id": "Viewing the version from {when} by {name}.",
+    "ko": "{name}님이 작성한 {when} 버전을 보고 있습니다."
+  },
+  {
+    "id": "Yesterday",
+    "ko": "어제"
+  },
+  {
+    "id": "Your draft will be replaced with the version from {when}. Your current draft stays in Revisions, and the live site won't change until you publish.",
+    "ko": "현재 초안을 {when} 버전으로 교체합니다. 기존 초안은 버전 기록에 남습니다. 복원한 내용은 게시하기 전까지 사이트에 반영되지 않습니다."
+  },
+  {
+    "id": "Your draft will be replaced with the version from {when}. Your current draft stays in Revisions, and the restored version goes live at the scheduled time.",
+    "ko": "현재 초안을 {when} 버전으로 교체합니다. 기존 초안은 버전 기록에 남습니다. 복원한 버전은 예약한 시각에 자동으로 게시됩니다."
+  },
+  {
+    "id": "Your unsaved changes will be lost.",
+    "ko": "저장하지 않은 변경 사항은 사라집니다."
+  },
+  {
+    "id": ", ",
+    "context": "Read aloud between a version's author and status",
+    "ko": ", "
+  }
+]

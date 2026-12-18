@@ -1,34 +1,44 @@
-# EmDash 한국어
+# EmDash 한국어판
 
-[롭폴드](https://github.com/robfold)가 운영하는 [EmDash CMS](https://github.com/emdash-cms/emdash) 관리자 화면의 비공식 한국어 번역 프로젝트입니다. 영어로 남은 문구를 찾아 번역하고, 실제 화면에서 검수한 뒤 공식 프로젝트에 제안합니다.
+[롭폴드](https://github.com/robfold)가 운영하는 [EmDash CMS](https://github.com/emdash-cms/emdash)의 비공식 한국어판입니다. 관리자 화면에서 한국어로 글을 편집하고 게시를 예약하거나 이전 버전을 복원할 수 있습니다.
 
-**[번역할 문구 찾기](STATUS.md)** · **[한국어 초안 읽기](REVIEW.md)** · **[번역 제안하기](https://github.com/robfold/emdash-ko/issues/new?template=translation.yml)**
+**[한국어판 소스](https://github.com/robfold/emdash/tree/ko)** · **[소스 ZIP 다운로드](https://github.com/robfold/emdash/archive/refs/heads/ko.zip)** · **[번역 제안](https://github.com/robfold/emdash-ko/issues/new?template=translation.yml)**
 
-## 지금 한국어를 선택할 수 있나요?
+## 내 컴퓨터에서 실행하기
 
-[EmDash 1.8.0](https://github.com/emdash-cms/emdash/releases/tag/emdash@1.8.0)의 [관리자 언어 목록](https://github.com/emdash-cms/emdash/blob/9787470108ded8a82d9a10b15e5953044ea48c46/packages/admin/src/locales/locales.ts#L208-L214)에서는 한국어 선택이 꺼져 있습니다. [한국어 번역 파일](https://github.com/emdash-cms/emdash/blob/9787470108ded8a82d9a10b15e5953044ea48c46/packages/admin/src/locales/ko/messages.po)에는 전체 4,037개 중 2,963개가 채워져 있고 1,074개가 비어 있습니다.
+Git, Node.js 24 이상, pnpm 11.9.0을 준비하세요. 공식 설치 명령은 원본 패키지를 설치하므로 한국어판은 아래처럼 `ko` 브랜치를 받으세요.
 
-이곳에서는 **공식 개발판**을 기준으로 작업합니다. [번역 현황](STATUS.md)에 기준 커밋과 문구 수를 표시합니다. 초안은 공식 번역 수에 포함하지 않습니다. 한국어 선택을 켜는 결정은 EmDash 관리자가 합니다.
+```sh
+git clone --branch ko --single-branch https://github.com/robfold/emdash.git emdash-korean
+cd emdash-korean
+pnpm install --frozen-lockfile
+pnpm build
+pnpm --filter emdash-demo dev --host localhost
+```
 
-관리자 메뉴와 버튼의 언어는 사이트에 쓰는 글의 언어와 별개입니다. 여러 언어로 글을 게시하려면 [콘텐츠 다국어 설정](https://docs.emdashcms.com/guides/internationalization/)을 참고하세요.
+ZIP으로 받았다면 압축을 풀고 `pnpm-lock.yaml`이 있는 폴더에서 `pnpm install` 단계부터 실행하세요. 첫 빌드에는 시간이 걸립니다.
 
-## 첫 검수 주제는 저장과 게시입니다
+1. [관리자 화면](http://localhost:4321/_emdash/admin)을 엽니다. 포트가 다르면 터미널에 표시된 주소에 `/_emdash/admin`을 붙입니다. 패스키를 등록할 때와 로그인할 때는 같은 호스트 이름을 사용합니다.
+2. 처음 실행할 때 사이트와 관리자 계정을 설정합니다. 데모 데이터는 로컬 SQLite에 저장됩니다.
+3. 브라우저의 기본 언어가 한국어라면 한국어로 시작합니다. 다른 언어로 열리면 관리자 설정에서 **한국어**를 선택합니다. 직접 고른 언어가 우선합니다.
 
-| 화면에 나오는 원문 | 한국어 표현 | 확인할 점 |
-| --- | --- | --- |
-| Save draft | 초안 저장 | 아직 게시하지 않은 글을 저장한다는 뜻이 분명한가요? |
-| Unpublish | 게시 취소 | 글이 삭제된다고 오해할 여지가 있나요? |
-| Set to draft | 초안으로 변경 | 여러 항목을 선택했을 때 예약 취소 안내와 잘 이어지나요? |
+위 명령은 개발용 데모를 실행합니다. 외부에 공개하는 운영 서버로 사용하지 마세요.
 
-‘초안으로 변경’은 기존 공식 번역입니다. ‘초안 저장’과 ‘게시 취소’는 검수 전 초안입니다. [용어 기준](GLOSSARY.md)에서 쓰임을 비교할 수 있습니다.
+## 한국어 적용 범위
 
-## 참여하기
+관리자 메뉴, 편집기, 확인창, 오류 메시지 등 [관리자 번역 파일](https://github.com/robfold/emdash/blob/ko/packages/admin/src/locales/ko/messages.po)을 번역합니다. 사이트에 작성한 글, 템플릿의 예제 콘텐츠, 플러그인이 독자적으로 표시하는 문구는 별도입니다.
 
-- **문구 하나 제안하기**　[이슈](https://github.com/robfold/emdash-ko/issues/new?template=translation.yml)에 어느 화면에서 어떤 문구를 봤는지, 어떻게 바꾸면 좋을지 적어 주세요.
-- **초안 검수하기**　[검수표](REVIEW.md)에서 원문과 한국어를 비교하세요. 코드 위치를 누르면 그 문구가 나오는 조건을 확인할 수 있습니다.
-- **직접 번역하기**　[기여 안내](CONTRIBUTING.md)에 번역 파일을 만들고 로컬 관리자 화면에서 확인하는 방법이 있습니다.
+| 저장소 | 역할 |
+| --- | --- |
+| [robfold/emdash-ko](https://github.com/robfold/emdash-ko) | 번역 원고, 용어 기준, 번역 제안, 자동 검사 |
+| [robfold/emdash의 ko 브랜치](https://github.com/robfold/emdash/tree/ko) | 한국어 번역과 언어 설정이 적용된 실행용 소스 |
+| [emdash-cms/emdash](https://github.com/emdash-cms/emdash) | 기준 원본. 한국어판은 롭폴드에서 별도로 관리합니다. |
 
-첫 초안에는 AI를 사용했습니다. [공식 기여 기준](https://github.com/emdash-cms/emdash/blob/main/docs/src/content/docs/contributing/translating.mdx)에 따라 한국어에 능통한 사람이 문구별로 검토하고 실행 중인 관리자 화면에서 확인한 내용만 공식 프로젝트에 제안합니다.
+[번역 현황](STATUS.md)에서 기준 커밋과 미번역 수를 확인할 수 있습니다. [번역 대조표](REVIEW.md)에는 롭폴드가 추가하거나 교정한 문구와 원문이 있습니다. 초안에 AI를 사용했고, 한국어 사용자가 첫 한국어판의 변경 문구와 실행 화면을 검수했습니다.
+
+## 번역에 참여하기
+
+[문구 제안](https://github.com/robfold/emdash-ko/issues/new?template=translation.yml)에 어느 화면에서 어떤 문구가 어색했는지 적어 주세요. 화면을 첨부할 때는 비공개 글과 개인정보를 가려 주세요. 파일을 직접 수정하려면 [기여 안내](CONTRIBUTING.md)와 [용어 기준](GLOSSARY.md)을 참고하세요.
 
 ## 출처와 라이선스
 

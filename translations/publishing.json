@@ -1,7 +1,7 @@
 [
   {
     "id": "Change publication date: {0}",
-    "ko": "게시일 변경 ({0})"
+    "ko": "게시 일시 변경 ({0})"
   },
   {
     "id": "Choose a date",
@@ -9,7 +9,7 @@
   },
   {
     "id": "Choose a time in the future",
-    "ko": "현재보다 나중 시각을 선택하세요."
+    "ko": "현재 시각 이후로 설정하세요."
   },
   {
     "id": "Choose a valid date",
@@ -21,7 +21,7 @@
   },
   {
     "id": "Choose when the unpublished changes go live.",
-    "ko": "아직 게시하지 않은 변경 사항을 공개할 시점을 선택하세요."
+    "ko": "변경 사항을 게시할 시점을 선택하세요."
   },
   {
     "id": "Choose when this entry is published.",
