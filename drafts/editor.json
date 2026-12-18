@@ -1,0 +1,94 @@
+[
+  {
+    "id": "Autosave paused",
+    "ko": "자동 저장 일시 중지"
+  },
+  {
+    "id": "Customize sidebar",
+    "ko": "사이드바 맞춤 설정"
+  },
+  {
+    "id": "Dismiss save error",
+    "ko": "저장 오류 알림 닫기"
+  },
+  {
+    "id": "Edit {itemLabel}: {tabEntryTitle}",
+    "ko": "{itemLabel} 편집 — {tabEntryTitle}"
+  },
+  {
+    "id": "Enter plain text...",
+    "ko": "서식 없는 텍스트 입력…"
+  },
+  {
+    "id": "Enter text...",
+    "ko": "텍스트 입력…"
+  },
+  {
+    "id": "Fix {field} in the {block} block to resume saving.",
+    "ko": "자동 저장을 다시 시작하려면 {block} 블록의 {field} 필드를 수정하세요."
+  },
+  {
+    "id": "Fix the {block} block to resume saving.",
+    "ko": "자동 저장을 다시 시작하려면 {block} 블록을 수정하세요."
+  },
+  {
+    "id": "Go back to editing first.",
+    "ko": "먼저 편집 화면으로 돌아가세요."
+  },
+  {
+    "id": "Hide comments",
+    "ko": "편집 의견 숨기기"
+  },
+  {
+    "id": "It has formatting this editor can’t keep.",
+    "ko": "이 편집기에서 유지할 수 없는 서식이 있습니다."
+  },
+  {
+    "id": "Joining…",
+    "ko": "공동 편집에 참여하는 중…"
+  },
+  {
+    "id": "Not saved",
+    "ko": "저장되지 않음"
+  },
+  {
+    "id": "Not saved yet",
+    "ko": "아직 저장하지 않음"
+  },
+  {
+    "id": "Offline",
+    "ko": "오프라인"
+  },
+  {
+    "id": "Save draft",
+    "ko": "초안 저장"
+  },
+  {
+    "id": "Show",
+    "ko": "오류 위치 보기"
+  },
+  {
+    "id": "Show comments",
+    "ko": "편집 의견 보기"
+  },
+  {
+    "id": "The plugin proposed a value this editor can't load.",
+    "ko": "플러그인이 제안한 값을 이 편집기에서 불러올 수 없습니다."
+  },
+  {
+    "id": "The plugin result has formatting this editor can't show, so it wasn't applied.",
+    "ko": "플러그인 결과에 이 편집기에서 표시할 수 없는 서식이 있어 적용하지 않았습니다."
+  },
+  {
+    "id": "This entry is still loading.",
+    "ko": "아직 항목을 불러오는 중입니다."
+  },
+  {
+    "id": "Unsaved changes",
+    "ko": "저장하지 않은 변경 사항"
+  },
+  {
+    "id": "Your change to {refusedFieldLabel} wasn’t saved",
+    "ko": "{refusedFieldLabel} 필드의 변경 사항을 저장하지 못했습니다"
+  }
+]

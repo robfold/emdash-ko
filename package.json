@@ -1,0 +1,19 @@
+{
+  "name": "emdash-ko",
+  "version": "0.0.0",
+  "private": true,
+  "description": "EmDash 관리자 화면의 한국어 번역과 검수",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test && node scripts/catalog.js check",
+    "build": "node scripts/catalog.js build",
+    "list": "node scripts/catalog.js list",
+    "sync": "node scripts/catalog.js sync"
+  },
+  "dependencies": {
+    "@messageformat/parser": "5.2.0",
+    "gettext-parser": "10.0.4"
+  }
+}

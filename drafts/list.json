@@ -1,0 +1,78 @@
+[
+  {
+    "id": "{collectionLabel} pagination",
+    "ko": "{collectionLabel} 페이지 이동"
+  },
+  {
+    "id": "{selectedCount, plural, one {Publish # item?} other {Publish # items?}}",
+    "ko": "{selectedCount, plural, one {항목 #개를 게시하시겠습니까?} other {항목 #개를 게시하시겠습니까?}}"
+  },
+  {
+    "id": "{selectedCount, plural, one {Set # item to draft?} other {Set # items to draft?}}",
+    "ko": "{selectedCount, plural, one {항목 #개를 초안으로 변경하시겠습니까?} other {항목 #개를 초안으로 변경하시겠습니까?}}"
+  },
+  {
+    "id": "{selectedCount, plural, one {This removes its schedule and publishes it immediately.} other {This removes their schedules and publishes them immediately.}}",
+    "ko": "{selectedCount, plural, one {예약을 취소하고 바로 게시합니다.} other {예약을 취소하고 바로 게시합니다.}}"
+  },
+  {
+    "id": "{selectedCount, plural, one {This removes its schedule. Visitors won't see it until you publish it again.} other {This removes their schedules. Visitors won't see them until you publish them again.}}",
+    "ko": "{selectedCount, plural, one {예약을 취소합니다. 다시 게시할 때까지 방문자에게 보이지 않습니다.} other {예약을 취소합니다. 다시 게시할 때까지 방문자에게 보이지 않습니다.}}"
+  },
+  {
+    "id": "{selectedCount, plural, one {Visitors will see it immediately.} other {Visitors will see them immediately.}}",
+    "ko": "{selectedCount, plural, one {방문자에게 바로 보입니다.} other {방문자에게 바로 보입니다.}}"
+  },
+  {
+    "id": "{selectedCount, plural, one {Visitors won't see it until you publish it again.} other {Visitors won't see them until you publish them again.}}",
+    "ko": "{selectedCount, plural, one {다시 게시할 때까지 방문자에게 보이지 않습니다.} other {다시 게시할 때까지 방문자에게 보이지 않습니다.}}"
+  },
+  {
+    "id": "Actions for {title}",
+    "ko": "‘{title}’ 작업"
+  },
+  {
+    "id": "Ascending",
+    "ko": "오름차순"
+  },
+  {
+    "id": "Descending",
+    "ko": "내림차순"
+  },
+  {
+    "id": "Moving to trash...",
+    "ko": "휴지통으로 이동 중…"
+  },
+  {
+    "id": "Order",
+    "ko": "정렬 순서"
+  },
+  {
+    "id": "Sort",
+    "ko": "정렬"
+  },
+  {
+    "id": "Sort by",
+    "ko": "정렬 기준"
+  },
+  {
+    "id": "Sort by {label}, ascending",
+    "ko": "{label} 기준 오름차순 정렬"
+  },
+  {
+    "id": "Sort by {label}, descending",
+    "ko": "{label} 기준 내림차순 정렬"
+  },
+  {
+    "id": "Trash pagination",
+    "ko": "휴지통 페이지 이동"
+  },
+  {
+    "id": "Unnamed user",
+    "ko": "이름 없는 사용자"
+  },
+  {
+    "id": "View published",
+    "ko": "게시본 보기"
+  }
+]

@@ -1,0 +1,31 @@
+name: 한국어 번역 제안
+description: 미번역 문구나 어색한 표현을 알려 주세요.
+title: "[번역] "
+body:
+  - type: markdown
+    attributes:
+      value: "이슈는 공개됩니다. 개인정보, 비공개 글, 인증 정보는 가려 주세요."
+  - type: input
+    id: screen
+    attributes:
+      label: 어느 화면에서 보셨나요?
+      placeholder: 글 편집 화면에서 게시 취소를 눌렀을 때
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: 원문 또는 현재 한국어 문구
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 제안하는 번역과 이유
+      description: 뜻이 모호한 부분만 적어도 됩니다.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 확인한 EmDash 버전 또는 커밋

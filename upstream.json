@@ -1,0 +1,8 @@
+{
+  "commit": "f9e12e82b3743c26dcb789c7272e48392ee4ff0b",
+  "sha256": {
+    "en/messages.po": "3e7288caa1a9a2b9673ceaf13b215e72c4ad293c1c93abd991503d4cfdb7db1c",
+    "ko/messages.po": "e7baaf3776fcf666e907fa8d73924773f0a0994dfea3acf9c151001012d4ba7c",
+    "locales.ts": "46c82948db9eb2d28367edf16fad4f555f2f67d2ed14c3cc0594fa897a9cfbf5"
+  }
+}
